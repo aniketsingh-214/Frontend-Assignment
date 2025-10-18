@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "adams-reed-and-kirk",
+    "name": "Adams, Reed and Kirk",
+    "ticker": "ADAM",
+    "industry": "Hospitality",
+    "founded": "2009-10-22",
+    "headquarters": {
+      "city": "Mumbai",
+      "state": "Tamil Nadu",
+      "country": "India"
+    },
+    "employees": 3657,
+    "revenue_usd": 50439246,
+    "website": "https://www.adams-reed-and-kirk.example",
+    "description": "Sharable maximized hardware",
+    "contacts": {
+      "general_email": "info@adams-reed-and-kirk.example",
+      "phone": "+91-62-5737-7425"
+    }
+  },
+  {
+    "id": "bennett-waters-and-nichols",
+    "name": "Bennett, Waters and Nichols",
+    "ticker": "BENN",
+    "industry": "Transportation",
+    "founded": "2018-06-29",
+    "headquarters": {
+      "city": "Pune",
+      "state": "Uttar Pradesh",
+      "country": "India"
+    },
+    "employees": 3098,
+    "revenue_usd": 91719724,
+    "website": "https://www.bennett-waters-and-nichols.example",
+    "description": "Horizontal needs-based application",
+    "contacts": {
+      "general_email": "info@bennett-waters-and-nichols.example",
+      "phone": "+91-41-5177-9566"
+    }
+  },
+  {
+    "id": "moore-inc",
+    "name": "Moore Inc",
+    "ticker": "MOOR",
+    "industry": "Hospitality",
+    "founded": "2008-12-14",
+    "headquarters": {
+      "city": "Mumbai",
+      "state": "Telangana",
+      "country": "India"
+    },
+    "employees": 3779,
+    "revenue_usd": 48808037,
+    "website": "https://www.moore-inc.example",
+    "description": "Proactive zero administration groupware",
+    "contacts": {
+      "general_email": "info@moore-inc.example",
+      "phone": "+91-83-1475-5361"
+    }
+  },
+  {
+    "id": "davis-garcia-and-brown",
+    "name": "Davis, Garcia and Brown",
+    "ticker": "DAVI",
+    "industry": "Real Estate",
+    "founded": "1981-07-18",
+    "headquarters": {
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "country": "India"
+    },
+    "employees": 268,
+    "revenue_usd": 90401319,
+    "website": "https://www.davis-garcia-and-brown.example",
+    "description": "Proactive stable knowledge user",
+    "contacts": {
+      "general_email": "info@davis-garcia-and-brown.example",
+      "phone": "+91-87-7992-2352"
+    }
+  },
+  {
+    "id": "wilson-inc",
+    "name": "Wilson Inc",
+    "ticker": "WILS",
+    "industry": "Technology",
+    "founded": "1993-02-09",
+    "headquarters": {
+      "city": "Chennai",
+      "state": "Uttar Pradesh",
+      "country": "India"
+    },
+    "employees": 2030,
+    "revenue_usd": 56800073,
+    "website": "https://www.wilson-inc.example",
+    "description": "User-centric asynchronous collaboration",
+    "contacts": {
+      "general_email": "info@wilson-inc.example",
+      "phone": "+91-70-5321-3284"
+    }
+  },
+  {
+    "id": "leon-plc",
+    "name": "Leon PLC",
+    "ticker": "LEON",
+    "industry": "Media",
+    "founded": "1990-07-23",
+    "headquarters": {
+      "city": "Chennai",
+      "state": "Uttar Pradesh",
+      "country": "India"
+    },
+    "employees": 397,
+    "revenue_usd": 70842893,
+    "website": "https://www.leon-plc.example",
+    "description": "Profit-focused needs-based extranet",
+    "contacts": {
+      "general_email": "info@leon-plc.example",
+      "phone": "+91-47-9390-7396"
+    }
+  },
+  {
+    "id": "robinson-and-sons",
+    "name": "Robinson and Sons",
+    "ticker": "ROBI",
+    "industry": "Media",
+    "founded": "2000-07-10",
+    "headquarters": {
+      "city": "Mumbai",
+      "state": "Telangana",
+      "country": "India"
+    },
+    "employees": 2464,
+    "revenue_usd": 23476634,
+    "website": "https://www.robinson-and-sons.example",
+    "description": "Organized static adapter",
+    "contacts": {
+      "general_email": "info@robinson-and-sons.example",
+      "phone": "+91-93-5602-4116"
+    }
+  },
+  {
+    "id": "gonzalez-lozano-and-townsend",
+    "name": "Gonzalez, Lozano and Townsend",
+    "ticker": "GONZ",
+    "industry": "Healthcare",
+    "founded": "2005-08-25",
+    "headquarters": {
+      "city": "Noida",
+      "state": "Delhi",
+      "country": "India"
+    },
+    "employees": 4857,
+    "revenue_usd": 32906156,
+    "website": "https://www.gonzalez-lozano-and-townsend.example",
+    "description": "Open-source uniform alliance",
+    "contacts": {
+      "general_email": "info@gonzalez-lozano-and-townsend.example",
+      "phone": "+91-61-6665-9596"
+    }
+  },
+  {
+    "id": "watson-richardson-and-rodriguez",
+    "name": "Watson, Richardson and Rodriguez",
+    "ticker": "WATS",
+    "industry": "Manufacturing",
+    "founded": "2002-02-02",
+    "headquarters": {
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "country": "India"
+    },
+    "employees": 716,
+    "revenue_usd": 20901075,
+    "website": "https://www.watson-richardson-and-rodriguez.example",
+    "description": "Re-contextualized grid-enabled synergy",
+    "contacts": {
+      "general_email": "info@watson-richardson-and-rodriguez.example",
+      "phone": "+91-86-3019-1189"
+    }
+  },
+  {
+    "id": "mcdonald-group",
+    "name": "Mcdonald Group",
+    "ticker": "MCDO",
+    "industry": "Finance",
+    "founded": "1992-10-26",
+    "headquarters": {
+      "city": "Ahmedabad",
+      "state": "Uttar Pradesh",
+      "country": "India"
+    },
+    "employees": 877,
+    "revenue_usd": 23596495,
+    "website": "https://www.mcdonald-group.example",
+    "description": "Function-based encompassing hardware",
+    "contacts": {
+      "general_email": "info@mcdonald-group.example",
+      "phone": "+91-96-3391-1932"
+    }
+  },
+  {
+    "id": "bailey-nelson-and-wagner",
+    "name": "Bailey, Nelson and Wagner",
+    "ticker": "BAIL",
+    "industry": "Media",
+    "founded": "2008-03-22",
+    "headquarters": {
+      "city": "Mumbai",
+      "state": "Uttar Pradesh",
+      "country": "India"
+    },
+    "employees": 4942,
+    "revenue_usd": 5753309,
+    "website": "https://www.bailey-nelson-and-wagner.example",
+    "description": "Programmable solution-oriented orchestration",
+    "contacts": {
+      "general_email": "info@bailey-nelson-and-wagner.example",
+      "phone": "+91-82-4065-8889"
+    }
+  },
+  {
+    "id": "cruz-hampton",
+    "name": "Cruz-Hampton",
+    "ticker": "CRUZ",
+    "industry": "Transportation",
+    "founded": "2002-07-26",
+    "headquarters": {
+      "city": "Noida",
+      "state": "Tamil Nadu",
+      "country": "India"
+    },
+    "employees": 2390,
+    "revenue_usd": 31767599,
+    "website": "https://www.cruz-hampton.example",
+    "description": "Fundamental disintermediate knowledgebase",
+    "contacts": {
+      "general_email": "info@cruz-hampton.example",
+      "phone": "+91-14-8138-9051"
+    }
+  },
+  {
+    "id": "lopez-sweeney-and-lambert",
+    "name": "Lopez, Sweeney and Lambert",
+    "ticker": "LOPE",
+    "industry": "Healthcare",
+    "founded": "2021-03-07",
+    "headquarters": {
+      "city": "Delhi",
+      "state": "Telangana",
+      "country": "India"
+    },
+    "employees": 2865,
+    "revenue_usd": 41479523,
+    "website": "https://www.lopez-sweeney-and-lambert.example",
+    "description": "Front-line global standardization",
+    "contacts": {
+      "general_email": "info@lopez-sweeney-and-lambert.example",
+      "phone": "+91-91-4976-3345"
+    }
+  },
+  {
+    "id": "gray-harvey",
+    "name": "Gray-Harvey",
+    "ticker": "GRAY",
+    "industry": "Healthcare",
+    "founded": "2022-10-12",
+    "headquarters": {
+      "city": "Hyderabad",
+      "state": "Gujarat",
+      "country": "India"
+    },
+    "employees": 4007,
+    "revenue_usd": 83795093,
+    "website": "https://www.gray-harvey.example",
+    "description": "Self-enabling multi-tasking throughput",
+    "contacts": {
+      "general_email": "info@gray-harvey.example",
+      "phone": "+91-62-2808-5248"
+    }
+  },
+  {
+    "id": "ochoa-martinez-and-garcia",
+    "name": "Ochoa, Martinez and Garcia",
+    "ticker": "OCHO",
+    "industry": "Automotive",
+    "founded": "1978-01-09",
+    "headquarters": {
+      "city": "Mumbai",
+      "state": "Tamil Nadu",
+      "country": "India"
+    },
+    "employees": 1778,
+    "revenue_usd": 48886027,
+    "website": "https://www.ochoa-martinez-and-garcia.example",
+    "description": "Extended dynamic analyzer",
+    "contacts": {
+      "general_email": "info@ochoa-martinez-and-garcia.example",
+      "phone": "+91-73-8232-6235"
+    }
+  },
+  {
+    "id": "thompson-plc",
+    "name": "Thompson PLC",
+    "ticker": "THOM",
+    "industry": "Finance",
+    "founded": "2001-03-08",
+    "headquarters": {
+      "city": "Ahmedabad",
+      "state": "Uttar Pradesh",
+      "country": "India"
+    },
+    "employees": 768,
+    "revenue_usd": 41066745,
+    "website": "https://www.thompson-plc.example",
+    "description": "Future-proofed radical groupware",
+    "contacts": {
+      "general_email": "info@thompson-plc.example",
+      "phone": "+91-57-8370-2604"
+    }
+  },
+  {
+    "id": "harmon-arnold-and-strickland",
+    "name": "Harmon, Arnold and Strickland",
+    "ticker": "HARM",
+    "industry": "Healthcare",
+    "founded": "1990-07-16",
+    "headquarters": {
+      "city": "Noida",
+      "state": "Delhi",
+      "country": "India"
+    },
+    "employees": 1583,
+    "revenue_usd": 49879586,
+    "website": "https://www.harmon-arnold-and-strickland.example",
+    "description": "Decentralized secondary knowledge user",
+    "contacts": {
+      "general_email": "info@harmon-arnold-and-strickland.example",
+      "phone": "+91-35-3949-5436"
+    }
+  },
+  {
+    "id": "jennings-and-sons",
+    "name": "Jennings and Sons",
+    "ticker": "JENN",
+    "industry": "Transportation",
+    "founded": "1991-01-26",
+    "headquarters": {
+      "city": "Delhi",
+      "state": "Uttar Pradesh",
+      "country": "India"
+    },
+    "employees": 205,
+    "revenue_usd": 45672607,
+    "website": "https://www.jennings-and-sons.example",
+    "description": "Seamless executive support",
+    "contacts": {
+      "general_email": "info@jennings-and-sons.example",
+      "phone": "+91-25-1822-5314"
+    }
+  },
+  {
+    "id": "perez-plc",
+    "name": "Perez PLC",
+    "ticker": "PERE",
+    "industry": "Agriculture",
+    "founded": "2016-12-24",
+    "headquarters": {
+      "city": "Bengaluru",
+      "state": "Gujarat",
+      "country": "India"
+    },
+    "employees": 1470,
+    "revenue_usd": 75336402,
+    "website": "https://www.perez-plc.example",
+    "description": "Synergized holistic knowledge user",
+    "contacts": {
+      "general_email": "info@perez-plc.example",
+      "phone": "+91-35-5933-2265"
+    }
+  },
+  {
+    "id": "lynch-mcfarland-and-campbell",
+    "name": "Lynch, Mcfarland and Campbell",
+    "ticker": "LYNC",
+    "industry": "Technology",
+    "founded": "1991-10-09",
+    "headquarters": {
+      "city": "Mumbai",
+      "state": "Tamil Nadu",
+      "country": "India"
+    },
+    "employees": 4405,
+    "revenue_usd": 80881593,
+    "website": "https://www.lynch-mcfarland-and-campbell.example",
+    "description": "Open-source bifurcated help-desk",
+    "contacts": {
+      "general_email": "info@lynch-mcfarland-and-campbell.example",
+      "phone": "+91-16-1491-8608"
+    }
+  },
+  {
+    "id": "campbell-llc",
+    "name": "Campbell LLC",
+    "ticker": "CAMP",
+    "industry": "Hospitality",
+    "founded": "1982-04-18",
+    "headquarters": {
+      "city": "Mumbai",
+      "state": "Uttar Pradesh",
+      "country": "India"
+    },
+    "employees": 3477,
+    "revenue_usd": 99130169,
+    "website": "https://www.campbell-llc.example",
+    "description": "Robust stable pricing structure",
+    "contacts": {
+      "general_email": "info@campbell-llc.example",
+      "phone": "+91-85-3866-9208"
+    }
+  },
+  {
+    "id": "mason-hunt",
+    "name": "Mason-Hunt",
+    "ticker": "MASO",
+    "industry": "Telecommunications",
+    "founded": "1991-10-02",
+    "headquarters": {
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "country": "India"
+    },
+    "employees": 621,
+    "revenue_usd": 88840496,
+    "website": "https://www.mason-hunt.example",
+    "description": "Cross-group eco-centric application",
+    "contacts": {
+      "general_email": "info@mason-hunt.example",
+      "phone": "+91-60-9219-1571"
+    }
+  },
+  {
+    "id": "barnes-watson",
+    "name": "Barnes-Watson",
+    "ticker": "BARN",
+    "industry": "Telecommunications",
+    "founded": "2011-10-05",
+    "headquarters": {
+      "city": "Noida",
+      "state": "Telangana",
+      "country": "India"
+    },
+    "employees": 4900,
+    "revenue_usd": 17097889,
+    "website": "https://www.barnes-watson.example",
+    "description": "Advanced context-sensitive infrastructure",
+    "contacts": {
+      "general_email": "info@barnes-watson.example",
+      "phone": "+91-38-5354-5465"
+    }
+  },
+  {
+    "id": "vincent-payne-and-acevedo",
+    "name": "Vincent, Payne and Acevedo",
+    "ticker": "VINC",
+    "industry": "Media",
+    "founded": "1982-01-12",
+    "headquarters": {
+      "city": "Ahmedabad",
+      "state": "Delhi",
+      "country": "India"
+    },
+    "employees": 4032,
+    "revenue_usd": 83001152,
+    "website": "https://www.vincent-payne-and-acevedo.example",
+    "description": "Re-engineered 24hour budgetary management",
+    "contacts": {
+      "general_email": "info@vincent-payne-and-acevedo.example",
+      "phone": "+91-72-1800-6507"
+    }
+  },
+  {
+    "id": "williams-thompson-and-sanders",
+    "name": "Williams, Thompson and Sanders",
+    "ticker": "WILL",
+    "industry": "Education",
+    "founded": "1989-02-27",
+    "headquarters": {
+      "city": "Ahmedabad",
+      "state": "Maharashtra",
+      "country": "India"
+    },
+    "employees": 3685,
+    "revenue_usd": 25041041,
+    "website": "https://www.williams-thompson-and-sanders.example",
+    "description": "Re-contextualized executive secured line",
+    "contacts": {
+      "general_email": "info@williams-thompson-and-sanders.example",
+      "phone": "+91-56-7715-6506"
+    }
+  },
+  {
+    "id": "robinson-levy",
+    "name": "Robinson-Levy",
+    "ticker": "ROBI",
+    "industry": "Healthcare",
+    "founded": "2007-10-11",
+    "headquarters": {
+      "city": "Mumbai",
+      "state": "Karnataka",
+      "country": "India"
+    },
+    "employees": 110,
+    "revenue_usd": 61000471,
+    "website": "https://www.robinson-levy.example",
+    "description": "Profound neutral standardization",
+    "contacts": {
+      "general_email": "info@robinson-levy.example",
+      "phone": "+91-36-1948-4041"
+    }
+  },
+  {
+    "id": "wolfe-inc",
+    "name": "Wolfe Inc",
+    "ticker": "WOLF",
+    "industry": "Finance",
+    "founded": "2023-08-15",
+    "headquarters": {
+      "city": "Mumbai",
+      "state": "Tamil Nadu",
+      "country": "India"
+    },
+    "employees": 1345,
+    "revenue_usd": 10031880,
+    "website": "https://www.wolfe-inc.example",
+    "description": "Decentralized tangible policy",
+    "contacts": {
+      "general_email": "info@wolfe-inc.example",
+      "phone": "+91-22-4129-7814"
+    }
+  },
+  {
+    "id": "rhodes-plc",
+    "name": "Rhodes PLC",
+    "ticker": "RHOD",
+    "industry": "Healthcare",
+    "founded": "2003-03-24",
+    "headquarters": {
+      "city": "Bengaluru",
+      "state": "Delhi",
+      "country": "India"
+    },
+    "employees": 3674,
+    "revenue_usd": 69033858,
+    "website": "https://www.rhodes-plc.example",
+    "description": "Streamlined mission-critical Internet solution",
+    "contacts": {
+      "general_email": "info@rhodes-plc.example",
+      "phone": "+91-64-1722-7863"
+    }
+  },
+  {
+    "id": "reed-villa-and-flowers",
+    "name": "Reed, Villa and Flowers",
+    "ticker": "REED",
+    "industry": "Retail",
+    "founded": "2024-05-28",
+    "headquarters": {
+      "city": "Noida",
+      "state": "Delhi",
+      "country": "India"
+    },
+    "employees": 2948,
+    "revenue_usd": 9115087,
+    "website": "https://www.reed-villa-and-flowers.example",
+    "description": "Versatile systemic structure",
+    "contacts": {
+      "general_email": "info@reed-villa-and-flowers.example",
+      "phone": "+91-54-8894-7461"
+    }
+  },
+  {
+    "id": "key-lee-and-green",
+    "name": "Key, Lee and Green",
+    "ticker": "KEY,",
+    "industry": "Real Estate",
+    "founded": "2023-07-25",
+    "headquarters": {
+      "city": "Delhi",
+      "state": "Maharashtra",
+      "country": "India"
+    },
+    "employees": 3380,
+    "revenue_usd": 60289487,
+    "website": "https://www.key-lee-and-green.example",
+    "description": "Organic hybrid help-desk",
+    "contacts": {
+      "general_email": "info@key-lee-and-green.example",
+      "phone": "+91-30-6391-5607"
+    }
+  },
+  {
+    "id": "cooper-fitzgerald-and-carpenter",
+    "name": "Cooper, Fitzgerald and Carpenter",
+    "ticker": "COOP",
+    "industry": "Education",
+    "founded": "1994-04-03",
+    "headquarters": {
+      "city": "Chennai",
+      "state": "Maharashtra",
+      "country": "India"
+    },
+    "employees": 596,
+    "revenue_usd": 73149339,
+    "website": "https://www.cooper-fitzgerald-and-carpenter.example",
+    "description": "Realigned composite synergy",
+    "contacts": {
+      "general_email": "info@cooper-fitzgerald-and-carpenter.example",
+      "phone": "+91-34-1128-1493"
+    }
+  },
+  {
+    "id": "ramirez-sloan",
+    "name": "Ramirez-Sloan",
+    "ticker": "RAMI",
+    "industry": "Technology",
+    "founded": "2008-07-25",
+    "headquarters": {
+      "city": "Delhi",
+      "state": "Gujarat",
+      "country": "India"
+    },
+    "employees": 3773,
+    "revenue_usd": 62874878,
+    "website": "https://www.ramirez-sloan.example",
+    "description": "Managed eco-centric encoding",
+    "contacts": {
+      "general_email": "info@ramirez-sloan.example",
+      "phone": "+91-66-2751-3443"
+    }
+  },
+  {
+    "id": "newman-smith",
+    "name": "Newman-Smith",
+    "ticker": "NEWM",
+    "industry": "Energy",
+    "founded": "1980-10-16",
+    "headquarters": {
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "country": "India"
+    },
+    "employees": 207,
+    "revenue_usd": 9761264,
+    "website": "https://www.newman-smith.example",
+    "description": "Vision-oriented demand-driven interface",
+    "contacts": {
+      "general_email": "info@newman-smith.example",
+      "phone": "+91-80-7307-3166"
+    }
+  },
+  {
+    "id": "lopez-inc",
+    "name": "Lopez Inc",
+    "ticker": "LOPE",
+    "industry": "Healthcare",
+    "founded": "1984-12-20",
+    "headquarters": {
+      "city": "Delhi",
+      "state": "Tamil Nadu",
+      "country": "India"
+    },
+    "employees": 743,
+    "revenue_usd": 43729727,
+    "website": "https://www.lopez-inc.example",
+    "description": "Total content-based leverage",
+    "contacts": {
+      "general_email": "info@lopez-inc.example",
+      "phone": "+91-20-4161-9623"
+    }
+  },
+  {
+    "id": "romero-gonzalez",
+    "name": "Romero-Gonzalez",
+    "ticker": "ROME",
+    "industry": "Technology",
+    "founded": "2010-05-19",
+    "headquarters": {
+      "city": "Chennai",
+      "state": "Uttar Pradesh",
+      "country": "India"
+    },
+    "employees": 2925,
+    "revenue_usd": 6585997,
+    "website": "https://www.romero-gonzalez.example",
+    "description": "Enhanced client-driven archive",
+    "contacts": {
+      "general_email": "info@romero-gonzalez.example",
+      "phone": "+91-41-1790-9713"
+    }
+  },
+  {
+    "id": "morgan-hill",
+    "name": "Morgan-Hill",
+    "ticker": "MORG",
+    "industry": "Transportation",
+    "founded": "2009-09-12",
+    "headquarters": {
+      "city": "Hyderabad",
+      "state": "Uttar Pradesh",
+      "country": "India"
+    },
+    "employees": 268,
+    "revenue_usd": 39352985,
+    "website": "https://www.morgan-hill.example",
+    "description": "Down-sized maximized circuit",
+    "contacts": {
+      "general_email": "info@morgan-hill.example",
+      "phone": "+91-14-5678-5548"
+    }
+  },
+  {
+    "id": "black-group",
+    "name": "Black Group",
+    "ticker": "BLAC",
+    "industry": "Telecommunications",
+    "founded": "1992-09-05",
+    "headquarters": {
+      "city": "Pune",
+      "state": "Karnataka",
+      "country": "India"
+    },
+    "employees": 4562,
+    "revenue_usd": 7188843,
+    "website": "https://www.black-group.example",
+    "description": "Sharable optimal structure",
+    "contacts": {
+      "general_email": "info@black-group.example",
+      "phone": "+91-60-9631-8376"
+    }
+  },
+  {
+    "id": "berry-ltd",
+    "name": "Berry Ltd",
+    "ticker": "BERR",
+    "industry": "Transportation",
+    "founded": "2019-06-05",
+    "headquarters": {
+      "city": "Chennai",
+      "state": "Delhi",
+      "country": "India"
+    },
+    "employees": 2507,
+    "revenue_usd": 41615451,
+    "website": "https://www.berry-ltd.example",
+    "description": "Fundamental full-range productivity",
+    "contacts": {
+      "general_email": "info@berry-ltd.example",
+      "phone": "+91-56-5844-7597"
+    }
+  },
+  {
+    "id": "martin-inc",
+    "name": "Martin Inc",
+    "ticker": "MART",
+    "industry": "Retail",
+    "founded": "2010-12-07",
+    "headquarters": {
+      "city": "Bengaluru",
+      "state": "Telangana",
+      "country": "India"
+    },
+    "employees": 4768,
+    "revenue_usd": 2536861,
+    "website": "https://www.martin-inc.example",
+    "description": "Integrated exuding utilization",
+    "contacts": {
+      "general_email": "info@martin-inc.example",
+      "phone": "+91-72-9960-8960"
+    }
+  },
+  {
+    "id": "lopez-lopez",
+    "name": "Lopez-Lopez",
+    "ticker": "LOPE",
+    "industry": "Hospitality",
+    "founded": "1991-09-04",
+    "headquarters": {
+      "city": "Noida",
+      "state": "Telangana",
+      "country": "India"
+    },
+    "employees": 453,
+    "revenue_usd": 97838054,
+    "website": "https://www.lopez-lopez.example",
+    "description": "Face-to-face systemic help-desk",
+    "contacts": {
+      "general_email": "info@lopez-lopez.example",
+      "phone": "+91-82-8121-4312"
+    }
+  },
+  {
+    "id": "nolan-may-and-graham",
+    "name": "Nolan, May and Graham",
+    "ticker": "NOLA",
+    "industry": "Retail",
+    "founded": "1992-09-08",
+    "headquarters": {
+      "city": "Noida",
+      "state": "Gujarat",
+      "country": "India"
+    },
+    "employees": 4810,
+    "revenue_usd": 73424574,
+    "website": "https://www.nolan-may-and-graham.example",
+    "description": "Synergized 24hour framework",
+    "contacts": {
+      "general_email": "info@nolan-may-and-graham.example",
+      "phone": "+91-43-1538-1100"
+    }
+  },
+  {
+    "id": "harrison-tapia",
+    "name": "Harrison-Tapia",
+    "ticker": "HARR",
+    "industry": "Agriculture",
+    "founded": "1993-10-18",
+    "headquarters": {
+      "city": "Hyderabad",
+      "state": "Karnataka",
+      "country": "India"
+    },
+    "employees": 2742,
+    "revenue_usd": 2633505,
+    "website": "https://www.harrison-tapia.example",
+    "description": "Cross-platform zero tolerance hardware",
+    "contacts": {
+      "general_email": "info@harrison-tapia.example",
+      "phone": "+91-54-5282-4453"
+    }
+  },
+  {
+    "id": "carter-berry",
+    "name": "Carter-Berry",
+    "ticker": "CART",
+    "industry": "Healthcare",
+    "founded": "1997-06-01",
+    "headquarters": {
+      "city": "Pune",
+      "state": "Tamil Nadu",
+      "country": "India"
+    },
+    "employees": 2301,
+    "revenue_usd": 77626136,
+    "website": "https://www.carter-berry.example",
+    "description": "User-friendly national customer loyalty",
+    "contacts": {
+      "general_email": "info@carter-berry.example",
+      "phone": "+91-19-9900-2762"
+    }
+  },
+  {
+    "id": "garner-patel-and-simmons",
+    "name": "Garner, Patel and Simmons",
+    "ticker": "GARN",
+    "industry": "Education",
+    "founded": "1979-05-10",
+    "headquarters": {
+      "city": "Ahmedabad",
+      "state": "Karnataka",
+      "country": "India"
+    },
+    "employees": 3934,
+    "revenue_usd": 78864921,
+    "website": "https://www.garner-patel-and-simmons.example",
+    "description": "Focused interactive core",
+    "contacts": {
+      "general_email": "info@garner-patel-and-simmons.example",
+      "phone": "+91-12-4156-5200"
+    }
+  },
+  {
+    "id": "hill-hernandez-and-blackburn",
+    "name": "Hill, Hernandez and Blackburn",
+    "ticker": "HILL",
+    "industry": "Construction",
+    "founded": "1984-05-28",
+    "headquarters": {
+      "city": "Noida",
+      "state": "Gujarat",
+      "country": "India"
+    },
+    "employees": 1892,
+    "revenue_usd": 40346409,
+    "website": "https://www.hill-hernandez-and-blackburn.example",
+    "description": "Implemented human-resource open system",
+    "contacts": {
+      "general_email": "info@hill-hernandez-and-blackburn.example",
+      "phone": "+91-41-3601-8573"
+    }
+  },
+  {
+    "id": "roberts-ho",
+    "name": "Roberts-Ho",
+    "ticker": "ROBE",
+    "industry": "Technology",
+    "founded": "1981-05-02",
+    "headquarters": {
+      "city": "Delhi",
+      "state": "Tamil Nadu",
+      "country": "India"
+    },
+    "employees": 3438,
+    "revenue_usd": 91947061,
+    "website": "https://www.roberts-ho.example",
+    "description": "Cross-group content-based model",
+    "contacts": {
+      "general_email": "info@roberts-ho.example",
+      "phone": "+91-61-6454-3401"
+    }
+  },
+  {
+    "id": "erickson-levine-and-wilson",
+    "name": "Erickson, Levine and Wilson",
+    "ticker": "ERIC",
+    "industry": "Automotive",
+    "founded": "2016-08-01",
+    "headquarters": {
+      "city": "Noida",
+      "state": "Telangana",
+      "country": "India"
+    },
+    "employees": 3027,
+    "revenue_usd": 65129195,
+    "website": "https://www.erickson-levine-and-wilson.example",
+    "description": "Horizontal static matrices",
+    "contacts": {
+      "general_email": "info@erickson-levine-and-wilson.example",
+      "phone": "+91-56-7741-4130"
+    }
+  },
+  {
+    "id": "zhang-inc",
+    "name": "Zhang Inc",
+    "ticker": "ZHAN",
+    "industry": "Automotive",
+    "founded": "2024-06-10",
+    "headquarters": {
+      "city": "Noida",
+      "state": "Gujarat",
+      "country": "India"
+    },
+    "employees": 355,
+    "revenue_usd": 87542935,
+    "website": "https://www.zhang-inc.example",
+    "description": "Advanced homogeneous concept",
+    "contacts": {
+      "general_email": "info@zhang-inc.example",
+      "phone": "+91-75-6664-1585"
+    }
+  },
+  {
+    "id": "singh-skinner",
+    "name": "Singh-Skinner",
+    "ticker": "SING",
+    "industry": "Education",
+    "founded": "2009-07-17",
+    "headquarters": {
+      "city": "Noida",
+      "state": "Delhi",
+      "country": "India"
+    },
+    "employees": 3385,
+    "revenue_usd": 75953131,
+    "website": "https://www.singh-skinner.example",
+    "description": "Implemented mission-critical flexibility",
+    "contacts": {
+      "general_email": "info@singh-skinner.example",
+      "phone": "+91-32-2381-7085"
+    }
+  },
+  {
+    "id": "arias-group",
+    "name": "Arias Group",
+    "ticker": "ARIA",
+    "industry": "Technology",
+    "founded": "1976-03-02",
+    "headquarters": {
+      "city": "Ahmedabad",
+      "state": "Delhi",
+      "country": "India"
+    },
+    "employees": 4443,
+    "revenue_usd": 78245969,
+    "website": "https://www.arias-group.example",
+    "description": "Public-key maximized workforce",
+    "contacts": {
+      "general_email": "info@arias-group.example",
+      "phone": "+91-37-1388-3583"
+    }
+  },
+  {
+    "id": "davis-powell-and-patel",
+    "name": "Davis, Powell and Patel",
+    "ticker": "DAVI",
+    "industry": "Energy",
+    "founded": "2012-06-01",
+    "headquarters": {
+      "city": "Bengaluru",
+      "state": "Tamil Nadu",
+      "country": "India"
+    },
+    "employees": 594,
+    "revenue_usd": 52672526,
+    "website": "https://www.davis-powell-and-patel.example",
+    "description": "Persevering high-level complexity",
+    "contacts": {
+      "general_email": "info@davis-powell-and-patel.example",
+      "phone": "+91-44-2620-8721"
+    }
+  },
+  {
+    "id": "warner-campbell-and-bradley",
+    "name": "Warner, Campbell and Bradley",
+    "ticker": "WARN",
+    "industry": "Telecommunications",
+    "founded": "1977-07-19",
+    "headquarters": {
+      "city": "Hyderabad",
+      "state": "Uttar Pradesh",
+      "country": "India"
+    },
+    "employees": 2009,
+    "revenue_usd": 46170736,
+    "website": "https://www.warner-campbell-and-bradley.example",
+    "description": "Open-source coherent info-mediaries",
+    "contacts": {
+      "general_email": "info@warner-campbell-and-bradley.example",
+      "phone": "+91-87-6058-4092"
+    }
+  },
+  {
+    "id": "ray-plc",
+    "name": "Ray PLC",
+    "ticker": "RAY ",
+    "industry": "Media",
+    "founded": "1979-02-18",
+    "headquarters": {
+      "city": "Noida",
+      "state": "Tamil Nadu",
+      "country": "India"
+    },
+    "employees": 3344,
+    "revenue_usd": 25099324,
+    "website": "https://www.ray-plc.example",
+    "description": "Innovative hybrid info-mediaries",
+    "contacts": {
+      "general_email": "info@ray-plc.example",
+      "phone": "+91-19-9074-2356"
+    }
+  },
+  {
+    "id": "schmidt-bell-and-atkins",
+    "name": "Schmidt, Bell and Atkins",
+    "ticker": "SCHM",
+    "industry": "Automotive",
+    "founded": "1995-08-01",
+    "headquarters": {
+      "city": "Mumbai",
+      "state": "Tamil Nadu",
+      "country": "India"
+    },
+    "employees": 4568,
+    "revenue_usd": 86747627,
+    "website": "https://www.schmidt-bell-and-atkins.example",
+    "description": "Profound optimal Graphical User Interface",
+    "contacts": {
+      "general_email": "info@schmidt-bell-and-atkins.example",
+      "phone": "+91-37-4767-6645"
+    }
+  },
+  {
+    "id": "harrison-ltd",
+    "name": "Harrison Ltd",
+    "ticker": "HARR",
+    "industry": "Agriculture",
+    "founded": "1978-08-17",
+    "headquarters": {
+      "city": "Bengaluru",
+      "state": "Delhi",
+      "country": "India"
+    },
+    "employees": 447,
+    "revenue_usd": 77794841,
+    "website": "https://www.harrison-ltd.example",
+    "description": "Re-contextualized scalable productivity",
+    "contacts": {
+      "general_email": "info@harrison-ltd.example",
+      "phone": "+91-28-9542-1199"
+    }
+  },
+  {
+    "id": "huff-dawson",
+    "name": "Huff-Dawson",
+    "ticker": "HUFF",
+    "industry": "Hospitality",
+    "founded": "1979-05-30",
+    "headquarters": {
+      "city": "Noida",
+      "state": "Uttar Pradesh",
+      "country": "India"
+    },
+    "employees": 3371,
+    "revenue_usd": 85805046,
+    "website": "https://www.huff-dawson.example",
+    "description": "Universal grid-enabled capacity",
+    "contacts": {
+      "general_email": "info@huff-dawson.example",
+      "phone": "+91-62-7411-2729"
+    }
+  },
+  {
+    "id": "campbell-group",
+    "name": "Campbell Group",
+    "ticker": "CAMP",
+    "industry": "Manufacturing",
+    "founded": "1993-10-08",
+    "headquarters": {
+      "city": "Bengaluru",
+      "state": "Delhi",
+      "country": "India"
+    },
+    "employees": 3894,
+    "revenue_usd": 19087157,
+    "website": "https://www.campbell-group.example",
+    "description": "Function-based object-oriented moratorium",
+    "contacts": {
+      "general_email": "info@campbell-group.example",
+      "phone": "+91-16-5333-7279"
+    }
+  },
+  {
+    "id": "price-hicks-and-kelley",
+    "name": "Price, Hicks and Kelley",
+    "ticker": "PRIC",
+    "industry": "Telecommunications",
+    "founded": "1978-11-12",
+    "headquarters": {
+      "city": "Ahmedabad",
+      "state": "Telangana",
+      "country": "India"
+    },
+    "employees": 607,
+    "revenue_usd": 69427339,
+    "website": "https://www.price-hicks-and-kelley.example",
+    "description": "Organic impactful service-desk",
+    "contacts": {
+      "general_email": "info@price-hicks-and-kelley.example",
+      "phone": "+91-77-3602-9293"
+    }
+  },
+  {
+    "id": "vaughn-hodges-and-green",
+    "name": "Vaughn, Hodges and Green",
+    "ticker": "VAUG",
+    "industry": "Agriculture",
+    "founded": "2022-01-28",
+    "headquarters": {
+      "city": "Delhi",
+      "state": "Gujarat",
+      "country": "India"
+    },
+    "employees": 3081,
+    "revenue_usd": 27506784,
+    "website": "https://www.vaughn-hodges-and-green.example",
+    "description": "Fully-configurable global product",
+    "contacts": {
+      "general_email": "info@vaughn-hodges-and-green.example",
+      "phone": "+91-16-5158-9843"
+    }
+  },
+  {
+    "id": "ruiz-sanders",
+    "name": "Ruiz-Sanders",
+    "ticker": "RUIZ",
+    "industry": "Technology",
+    "founded": "1981-04-20",
+    "headquarters": {
+      "city": "Ahmedabad",
+      "state": "Karnataka",
+      "country": "India"
+    },
+    "employees": 3379,
+    "revenue_usd": 32123992,
+    "website": "https://www.ruiz-sanders.example",
+    "description": "Multi-lateral upward-trending website",
+    "contacts": {
+      "general_email": "info@ruiz-sanders.example",
+      "phone": "+91-77-8937-6938"
+    }
+  },
+  {
+    "id": "davis-jackson-and-rodgers",
+    "name": "Davis, Jackson and Rodgers",
+    "ticker": "DAVI",
+    "industry": "Construction",
+    "founded": "1977-07-20",
+    "headquarters": {
+      "city": "Noida",
+      "state": "Delhi",
+      "country": "India"
+    },
+    "employees": 3529,
+    "revenue_usd": 47041932,
+    "website": "https://www.davis-jackson-and-rodgers.example",
+    "description": "Integrated 3rdgeneration protocol",
+    "contacts": {
+      "general_email": "info@davis-jackson-and-rodgers.example",
+      "phone": "+91-90-1267-4692"
+    }
+  },
+  {
+    "id": "gutierrez-weber-and-miller",
+    "name": "Gutierrez, Weber and Miller",
+    "ticker": "GUTI",
+    "industry": "Healthcare",
+    "founded": "2020-06-19",
+    "headquarters": {
+      "city": "Chennai",
+      "state": "Gujarat",
+      "country": "India"
+    },
+    "employees": 1221,
+    "revenue_usd": 49340018,
+    "website": "https://www.gutierrez-weber-and-miller.example",
+    "description": "Universal bottom-line hierarchy",
+    "contacts": {
+      "general_email": "info@gutierrez-weber-and-miller.example",
+      "phone": "+91-82-5890-2643"
+    }
+  },
+  {
+    "id": "best-ltd",
+    "name": "Best Ltd",
+    "ticker": "BEST",
+    "industry": "Technology",
+    "founded": "2009-05-15",
+    "headquarters": {
+      "city": "Mumbai",
+      "state": "Tamil Nadu",
+      "country": "India"
+    },
+    "employees": 2391,
+    "revenue_usd": 88076513,
+    "website": "https://www.best-ltd.example",
+    "description": "Right-sized fresh-thinking artificial intelligence",
+    "contacts": {
+      "general_email": "info@best-ltd.example",
+      "phone": "+91-18-6450-9100"
+    }
+  },
+  {
+    "id": "chapman-anderson-and-mcguire",
+    "name": "Chapman, Anderson and Mcguire",
+    "ticker": "CHAP",
+    "industry": "Manufacturing",
+    "founded": "1993-01-31",
+    "headquarters": {
+      "city": "Noida",
+      "state": "Gujarat",
+      "country": "India"
+    },
+    "employees": 1726,
+    "revenue_usd": 44087221,
+    "website": "https://www.chapman-anderson-and-mcguire.example",
+    "description": "Devolved value-added frame",
+    "contacts": {
+      "general_email": "info@chapman-anderson-and-mcguire.example",
+      "phone": "+91-64-9965-7695"
+    }
+  },
+  {
+    "id": "foster-johnson",
+    "name": "Foster-Johnson",
+    "ticker": "FOST",
+    "industry": "Telecommunications",
+    "founded": "1993-06-26",
+    "headquarters": {
+      "city": "Bengaluru",
+      "state": "Gujarat",
+      "country": "India"
+    },
+    "employees": 3215,
+    "revenue_usd": 50285869,
+    "website": "https://www.foster-johnson.example",
+    "description": "Programmable logistical budgetary management",
+    "contacts": {
+      "general_email": "info@foster-johnson.example",
+      "phone": "+91-78-3151-1787"
+    }
+  },
+  {
+    "id": "lang-daniels-and-ayala",
+    "name": "Lang, Daniels and Ayala",
+    "ticker": "LANG",
+    "industry": "Technology",
+    "founded": "1983-08-13",
+    "headquarters": {
+      "city": "Pune",
+      "state": "Karnataka",
+      "country": "India"
+    },
+    "employees": 2487,
+    "revenue_usd": 58266218,
+    "website": "https://www.lang-daniels-and-ayala.example",
+    "description": "Polarized real-time policy",
+    "contacts": {
+      "general_email": "info@lang-daniels-and-ayala.example",
+      "phone": "+91-77-8381-7537"
+    }
+  },
+  {
+    "id": "munoz-ltd",
+    "name": "Munoz Ltd",
+    "ticker": "MUNO",
+    "industry": "Energy",
+    "founded": "2004-05-27",
+    "headquarters": {
+      "city": "Hyderabad",
+      "state": "Maharashtra",
+      "country": "India"
+    },
+    "employees": 4367,
+    "revenue_usd": 68140835,
+    "website": "https://www.munoz-ltd.example",
+    "description": "Horizontal tertiary budgetary management",
+    "contacts": {
+      "general_email": "info@munoz-ltd.example",
+      "phone": "+91-81-3970-3983"
+    }
+  },
+  {
+    "id": "clark-lloyd",
+    "name": "Clark-Lloyd",
+    "ticker": "CLAR",
+    "industry": "Media",
+    "founded": "2009-03-24",
+    "headquarters": {
+      "city": "Pune",
+      "state": "Delhi",
+      "country": "India"
+    },
+    "employees": 3122,
+    "revenue_usd": 77991312,
+    "website": "https://www.clark-lloyd.example",
+    "description": "Fully-configurable logistical archive",
+    "contacts": {
+      "general_email": "info@clark-lloyd.example",
+      "phone": "+91-99-4109-4985"
+    }
+  },
+  {
+    "id": "contreras-ingram",
+    "name": "Contreras-Ingram",
+    "ticker": "CONT",
+    "industry": "Automotive",
+    "founded": "2017-11-28",
+    "headquarters": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India"
+    },
+    "employees": 4667,
+    "revenue_usd": 3397659,
+    "website": "https://www.contreras-ingram.example",
+    "description": "Front-line systematic database",
+    "contacts": {
+      "general_email": "info@contreras-ingram.example",
+      "phone": "+91-68-7605-7735"
+    }
+  },
+  {
+    "id": "lucas-group",
+    "name": "Lucas Group",
+    "ticker": "LUCA",
+    "industry": "Manufacturing",
+    "founded": "1988-08-26",
+    "headquarters": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India"
+    },
+    "employees": 2065,
+    "revenue_usd": 73597861,
+    "website": "https://www.lucas-group.example",
+    "description": "Optimized bi-directional knowledgebase",
+    "contacts": {
+      "general_email": "info@lucas-group.example",
+      "phone": "+91-63-7946-8821"
+    }
+  },
+  {
+    "id": "thomas-walsh",
+    "name": "Thomas-Walsh",
+    "ticker": "THOM",
+    "industry": "Agriculture",
+    "founded": "1996-02-09",
+    "headquarters": {
+      "city": "Mumbai",
+      "state": "Gujarat",
+      "country": "India"
+    },
+    "employees": 2188,
+    "revenue_usd": 61842189,
+    "website": "https://www.thomas-walsh.example",
+    "description": "Ameliorated bifurcated pricing structure",
+    "contacts": {
+      "general_email": "info@thomas-walsh.example",
+      "phone": "+91-46-1287-2802"
+    }
+  },
+  {
+    "id": "hoffman-llc",
+    "name": "Hoffman LLC",
+    "ticker": "HOFF",
+    "industry": "Finance",
+    "founded": "2003-06-19",
+    "headquarters": {
+      "city": "Mumbai",
+      "state": "Telangana",
+      "country": "India"
+    },
+    "employees": 2147,
+    "revenue_usd": 58071856,
+    "website": "https://www.hoffman-llc.example",
+    "description": "Inverse dynamic definition",
+    "contacts": {
+      "general_email": "info@hoffman-llc.example",
+      "phone": "+91-38-8278-8674"
+    }
+  },
+  {
+    "id": "parker-carroll",
+    "name": "Parker-Carroll",
+    "ticker": "PARK",
+    "industry": "Construction",
+    "founded": "2021-11-19",
+    "headquarters": {
+      "city": "Pune",
+      "state": "Tamil Nadu",
+      "country": "India"
+    },
+    "employees": 84,
+    "revenue_usd": 40746920,
+    "website": "https://www.parker-carroll.example",
+    "description": "Customer-focused full-range utilization",
+    "contacts": {
+      "general_email": "info@parker-carroll.example",
+      "phone": "+91-62-3948-3785"
+    }
+  },
+  {
+    "id": "white-smith-and-day",
+    "name": "White, Smith and Day",
+    "ticker": "WHIT",
+    "industry": "Telecommunications",
+    "founded": "2018-03-01",
+    "headquarters": {
+      "city": "Bengaluru",
+      "state": "Delhi",
+      "country": "India"
+    },
+    "employees": 1197,
+    "revenue_usd": 98059150,
+    "website": "https://www.white-smith-and-day.example",
+    "description": "Synergistic well-modulated implementation",
+    "contacts": {
+      "general_email": "info@white-smith-and-day.example",
+      "phone": "+91-64-3578-9333"
+    }
+  },
+  {
+    "id": "marks-ltd",
+    "name": "Marks Ltd",
+    "ticker": "MARK",
+    "industry": "Education",
+    "founded": "1987-09-12",
+    "headquarters": {
+      "city": "Noida",
+      "state": "Karnataka",
+      "country": "India"
+    },
+    "employees": 544,
+    "revenue_usd": 17009327,
+    "website": "https://www.marks-ltd.example",
+    "description": "Organized scalable hub",
+    "contacts": {
+      "general_email": "info@marks-ltd.example",
+      "phone": "+91-27-6508-4036"
+    }
+  },
+  {
+    "id": "reynolds-plc",
+    "name": "Reynolds PLC",
+    "ticker": "REYN",
+    "industry": "Retail",
+    "founded": "2003-07-06",
+    "headquarters": {
+      "city": "Noida",
+      "state": "Tamil Nadu",
+      "country": "India"
+    },
+    "employees": 3605,
+    "revenue_usd": 5215709,
+    "website": "https://www.reynolds-plc.example",
+    "description": "Universal intermediate data-warehouse",
+    "contacts": {
+      "general_email": "info@reynolds-plc.example",
+      "phone": "+91-70-6986-6143"
+    }
+  },
+  {
+    "id": "macias-plc",
+    "name": "Macias PLC",
+    "ticker": "MACI",
+    "industry": "Automotive",
+    "founded": "1988-06-27",
+    "headquarters": {
+      "city": "Ahmedabad",
+      "state": "Karnataka",
+      "country": "India"
+    },
+    "employees": 4782,
+    "revenue_usd": 73342046,
+    "website": "https://www.macias-plc.example",
+    "description": "Decentralized well-modulated orchestration",
+    "contacts": {
+      "general_email": "info@macias-plc.example",
+      "phone": "+91-44-6693-8664"
+    }
+  },
+  {
+    "id": "huynh-davidson-and-douglas",
+    "name": "Huynh, Davidson and Douglas",
+    "ticker": "HUYN",
+    "industry": "Hospitality",
+    "founded": "1990-12-20",
+    "headquarters": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India"
+    },
+    "employees": 156,
+    "revenue_usd": 59612670,
+    "website": "https://www.huynh-davidson-and-douglas.example",
+    "description": "Cross-group client-server moratorium",
+    "contacts": {
+      "general_email": "info@huynh-davidson-and-douglas.example",
+      "phone": "+91-34-4867-8864"
+    }
+  },
+  {
+    "id": "bonilla-group",
+    "name": "Bonilla Group",
+    "ticker": "BONI",
+    "industry": "Telecommunications",
+    "founded": "1978-07-04",
+    "headquarters": {
+      "city": "Noida",
+      "state": "Maharashtra",
+      "country": "India"
+    },
+    "employees": 4992,
+    "revenue_usd": 84254832,
+    "website": "https://www.bonilla-group.example",
+    "description": "Enhanced radical installation",
+    "contacts": {
+      "general_email": "info@bonilla-group.example",
+      "phone": "+91-67-5832-9935"
+    }
+  },
+  {
+    "id": "romero-inc",
+    "name": "Romero Inc",
+    "ticker": "ROME",
+    "industry": "Education",
+    "founded": "2023-04-12",
+    "headquarters": {
+      "city": "Hyderabad",
+      "state": "Maharashtra",
+      "country": "India"
+    },
+    "employees": 2567,
+    "revenue_usd": 3299947,
+    "website": "https://www.romero-inc.example",
+    "description": "Universal leadingedge function",
+    "contacts": {
+      "general_email": "info@romero-inc.example",
+      "phone": "+91-60-6118-6786"
+    }
+  },
+  {
+    "id": "cooper-ortiz-and-torres",
+    "name": "Cooper, Ortiz and Torres",
+    "ticker": "COOP",
+    "industry": "Construction",
+    "founded": "2015-10-05",
+    "headquarters": {
+      "city": "Chennai",
+      "state": "Maharashtra",
+      "country": "India"
+    },
+    "employees": 1868,
+    "revenue_usd": 28208193,
+    "website": "https://www.cooper-ortiz-and-torres.example",
+    "description": "Re-contextualized stable pricing structure",
+    "contacts": {
+      "general_email": "info@cooper-ortiz-and-torres.example",
+      "phone": "+91-53-2604-2085"
+    }
+  },
+  {
+    "id": "allen-llc",
+    "name": "Allen LLC",
+    "ticker": "ALLE",
+    "industry": "Media",
+    "founded": "2019-08-02",
+    "headquarters": {
+      "city": "Hyderabad",
+      "state": "Gujarat",
+      "country": "India"
+    },
+    "employees": 1142,
+    "revenue_usd": 38221611,
+    "website": "https://www.allen-llc.example",
+    "description": "Customizable actuating array",
+    "contacts": {
+      "general_email": "info@allen-llc.example",
+      "phone": "+91-12-7072-7647"
+    }
+  },
+  {
+    "id": "foster-ltd",
+    "name": "Foster Ltd",
+    "ticker": "FOST",
+    "industry": "Real Estate",
+    "founded": "2004-03-09",
+    "headquarters": {
+      "city": "Bengaluru",
+      "state": "Maharashtra",
+      "country": "India"
+    },
+    "employees": 2618,
+    "revenue_usd": 35652241,
+    "website": "https://www.foster-ltd.example",
+    "description": "Distributed asymmetric initiative",
+    "contacts": {
+      "general_email": "info@foster-ltd.example",
+      "phone": "+91-81-1096-2437"
+    }
+  },
+  {
+    "id": "hines-roman-and-browning",
+    "name": "Hines, Roman and Browning",
+    "ticker": "HINE",
+    "industry": "Manufacturing",
+    "founded": "1977-04-24",
+    "headquarters": {
+      "city": "Pune",
+      "state": "Telangana",
+      "country": "India"
+    },
+    "employees": 2638,
+    "revenue_usd": 93426735,
+    "website": "https://www.hines-roman-and-browning.example",
+    "description": "Cross-platform heuristic superstructure",
+    "contacts": {
+      "general_email": "info@hines-roman-and-browning.example",
+      "phone": "+91-38-1129-9907"
+    }
+  },
+  {
+    "id": "mcconnell-willis-and-salazar",
+    "name": "Mcconnell, Willis and Salazar",
+    "ticker": "MCCO",
+    "industry": "Education",
+    "founded": "2024-06-29",
+    "headquarters": {
+      "city": "Pune",
+      "state": "Tamil Nadu",
+      "country": "India"
+    },
+    "employees": 3452,
+    "revenue_usd": 69119000,
+    "website": "https://www.mcconnell-willis-and-salazar.example",
+    "description": "Organized responsive focus group",
+    "contacts": {
+      "general_email": "info@mcconnell-willis-and-salazar.example",
+      "phone": "+91-35-9072-3510"
+    }
+  },
+  {
+    "id": "caldwell-robinson",
+    "name": "Caldwell-Robinson",
+    "ticker": "CALD",
+    "industry": "Media",
+    "founded": "2007-11-19",
+    "headquarters": {
+      "city": "Bengaluru",
+      "state": "Uttar Pradesh",
+      "country": "India"
+    },
+    "employees": 2123,
+    "revenue_usd": 61112496,
+    "website": "https://www.caldwell-robinson.example",
+    "description": "Public-key even-keeled moratorium",
+    "contacts": {
+      "general_email": "info@caldwell-robinson.example",
+      "phone": "+91-27-3507-8810"
+    }
+  },
+  {
+    "id": "brown-inc",
+    "name": "Brown Inc",
+    "ticker": "BROW",
+    "industry": "Hospitality",
+    "founded": "2005-11-29",
+    "headquarters": {
+      "city": "Bengaluru",
+      "state": "Delhi",
+      "country": "India"
+    },
+    "employees": 961,
+    "revenue_usd": 74794394,
+    "website": "https://www.brown-inc.example",
+    "description": "Optimized stable superstructure",
+    "contacts": {
+      "general_email": "info@brown-inc.example",
+      "phone": "+91-11-4526-6779"
+    }
+  },
+  {
+    "id": "nguyen-ltd",
+    "name": "Nguyen Ltd",
+    "ticker": "NGUY",
+    "industry": "Construction",
+    "founded": "1980-06-29",
+    "headquarters": {
+      "city": "Ahmedabad",
+      "state": "Telangana",
+      "country": "India"
+    },
+    "employees": 1236,
+    "revenue_usd": 3580753,
+    "website": "https://www.nguyen-ltd.example",
+    "description": "Multi-layered client-server monitoring",
+    "contacts": {
+      "general_email": "info@nguyen-ltd.example",
+      "phone": "+91-94-9583-1882"
+    }
+  },
+  {
+    "id": "esparza-gray-and-williams",
+    "name": "Esparza, Gray and Williams",
+    "ticker": "ESPA",
+    "industry": "Hospitality",
+    "founded": "1998-10-26",
+    "headquarters": {
+      "city": "Chennai",
+      "state": "Telangana",
+      "country": "India"
+    },
+    "employees": 2364,
+    "revenue_usd": 99414994,
+    "website": "https://www.esparza-gray-and-williams.example",
+    "description": "Switchable zero-defect hub",
+    "contacts": {
+      "general_email": "info@esparza-gray-and-williams.example",
+      "phone": "+91-59-6419-9407"
+    }
+  },
+  {
+    "id": "hart-fuller",
+    "name": "Hart-Fuller",
+    "ticker": "HART",
+    "industry": "Retail",
+    "founded": "2004-02-02",
+    "headquarters": {
+      "city": "Bengaluru",
+      "state": "Gujarat",
+      "country": "India"
+    },
+    "employees": 441,
+    "revenue_usd": 39723284,
+    "website": "https://www.hart-fuller.example",
+    "description": "Streamlined bifurcated definition",
+    "contacts": {
+      "general_email": "info@hart-fuller.example",
+      "phone": "+91-25-7729-5179"
+    }
+  },
+  {
+    "id": "baxter-anderson",
+    "name": "Baxter-Anderson",
+    "ticker": "BAXT",
+    "industry": "Manufacturing",
+    "founded": "1996-01-03",
+    "headquarters": {
+      "city": "Hyderabad",
+      "state": "Uttar Pradesh",
+      "country": "India"
+    },
+    "employees": 4278,
+    "revenue_usd": 67215958,
+    "website": "https://www.baxter-anderson.example",
+    "description": "Triple-buffered needs-based focus group",
+    "contacts": {
+      "general_email": "info@baxter-anderson.example",
+      "phone": "+91-10-1618-3218"
+    }
+  },
+  {
+    "id": "griffin-wilson",
+    "name": "Griffin-Wilson",
+    "ticker": "GRIF",
+    "industry": "Transportation",
+    "founded": "2005-09-28",
+    "headquarters": {
+      "city": "Mumbai",
+      "state": "Gujarat",
+      "country": "India"
+    },
+    "employees": 497,
+    "revenue_usd": 13424849,
+    "website": "https://www.griffin-wilson.example",
+    "description": "Face-to-face composite contingency",
+    "contacts": {
+      "general_email": "info@griffin-wilson.example",
+      "phone": "+91-75-1342-4289"
+    }
+  },
+  {
+    "id": "robertson-doyle",
+    "name": "Robertson-Doyle",
+    "ticker": "ROBE",
+    "industry": "Construction",
+    "founded": "2024-09-11",
+    "headquarters": {
+      "city": "Noida",
+      "state": "Gujarat",
+      "country": "India"
+    },
+    "employees": 4134,
+    "revenue_usd": 10912165,
+    "website": "https://www.robertson-doyle.example",
+    "description": "Intuitive zero tolerance definition",
+    "contacts": {
+      "general_email": "info@robertson-doyle.example",
+      "phone": "+91-46-6139-4334"
+    }
+  },
+  {
+    "id": "lane-smith",
+    "name": "Lane-Smith",
+    "ticker": "LANE",
+    "industry": "Healthcare",
+    "founded": "2015-03-13",
+    "headquarters": {
+      "city": "Ahmedabad",
+      "state": "Tamil Nadu",
+      "country": "India"
+    },
+    "employees": 4729,
+    "revenue_usd": 95733619,
+    "website": "https://www.lane-smith.example",
+    "description": "Assimilated methodical strategy",
+    "contacts": {
+      "general_email": "info@lane-smith.example",
+      "phone": "+91-59-4694-6372"
+    }
+  },
+  {
+    "id": "evans-pearson",
+    "name": "Evans-Pearson",
+    "ticker": "EVAN",
+    "industry": "Telecommunications",
+    "founded": "1977-10-05",
+    "headquarters": {
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "country": "India"
+    },
+    "employees": 2376,
+    "revenue_usd": 95008696,
+    "website": "https://www.evans-pearson.example",
+    "description": "Triple-buffered interactive concept",
+    "contacts": {
+      "general_email": "info@evans-pearson.example",
+      "phone": "+91-83-5753-6985"
+    }
+  },
+  {
+    "id": "phillips-nelson-and-palmer",
+    "name": "Phillips, Nelson and Palmer",
+    "ticker": "PHIL",
+    "industry": "Education",
+    "founded": "2017-08-01",
+    "headquarters": {
+      "city": "Pune",
+      "state": "Karnataka",
+      "country": "India"
+    },
+    "employees": 4003,
+    "revenue_usd": 20695494,
+    "website": "https://www.phillips-nelson-and-palmer.example",
+    "description": "Extended object-oriented emulation",
+    "contacts": {
+      "general_email": "info@phillips-nelson-and-palmer.example",
+      "phone": "+91-80-2391-7625"
+    }
+  },
+  {
+    "id": "scott-and-sons",
+    "name": "Scott and Sons",
+    "ticker": "SCOT",
+    "industry": "Real Estate",
+    "founded": "1992-10-25",
+    "headquarters": {
+      "city": "Mumbai",
+      "state": "Gujarat",
+      "country": "India"
+    },
+    "employees": 253,
+    "revenue_usd": 43562725,
+    "website": "https://www.scott-and-sons.example",
+    "description": "Persevering uniform frame",
+    "contacts": {
+      "general_email": "info@scott-and-sons.example",
+      "phone": "+91-15-2891-7757"
+    }
+  },
+  {
+    "id": "davis-taylor-and-williams",
+    "name": "Davis, Taylor and Williams",
+    "ticker": "DAVI",
+    "industry": "Telecommunications",
+    "founded": "1997-11-07",
+    "headquarters": {
+      "city": "Bengaluru",
+      "state": "Maharashtra",
+      "country": "India"
+    },
+    "employees": 4253,
+    "revenue_usd": 4723006,
+    "website": "https://www.davis-taylor-and-williams.example",
+    "description": "Focused non-volatile productivity",
+    "contacts": {
+      "general_email": "info@davis-taylor-and-williams.example",
+      "phone": "+91-73-7856-9353"
+    }
+  },
+  {
+    "id": "garrett-howell",
+    "name": "Garrett-Howell",
+    "ticker": "GARR",
+    "industry": "Real Estate",
+    "founded": "2006-07-17",
+    "headquarters": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India"
+    },
+    "employees": 2395,
+    "revenue_usd": 89688142,
+    "website": "https://www.garrett-howell.example",
+    "description": "Upgradable even-keeled instruction set",
+    "contacts": {
+      "general_email": "info@garrett-howell.example",
+      "phone": "+91-50-8626-7091"
+    }
+  },
+  {
+    "id": "perez-inc",
+    "name": "Perez Inc",
+    "ticker": "PERE",
+    "industry": "Energy",
+    "founded": "1982-08-02",
+    "headquarters": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India"
+    },
+    "employees": 1147,
+    "revenue_usd": 45535555,
+    "website": "https://www.perez-inc.example",
+    "description": "Reactive hybrid process improvement",
+    "contacts": {
+      "general_email": "info@perez-inc.example",
+      "phone": "+91-38-7576-3683"
+    }
+  }
+]
